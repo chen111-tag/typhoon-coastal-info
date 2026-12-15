@@ -7,7 +7,7 @@
     "activeEndpoint": "https://typhoon.slt.zj.gov.cn/Api/TyhoonActivity",
     "detailEndpoint": "https://typhoon.slt.zj.gov.cn/Api/TyphoonInfo/"
   },
-  "fetchedAt": "2026-12-14T06:35:25.462Z",
+  "fetchedAt": "2026-12-15T02:42:20.348Z",
   "sourceUpdatedAt": null,
   "storms": [],
   "warningStatus": "not-connected"
